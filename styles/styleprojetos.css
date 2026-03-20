@@ -1,0 +1,82 @@
+@import url('style.css');
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+.z-album{
+    width: 350px;
+    margin-top: 20px;
+}
+.sobre{
+padding: 70px;
+margin: 60px 30px 100px 30px;
+background-color: #fffce0;
+border-radius: 5px;
+border: 2px solid #b5b298;
+}
+
+.sobre2{
+    display: flex;
+    gap: 100px;
+}
+.subtitulo-sobre{
+    margin-top: -35px;
+    margin-bottom: 15px;
+    font-size: 30px;
+    color: #45391d;
+    text-shadow: -1px -1px 7px #9f9797;
+}
+.sobre-p{
+    font-size: 17px;
+    margin: 17px 0 5px 0;
+    font-weight: bold;
+}
+.capa1{
+    font-family: "Uncial Antiqua", system-ui;
+    padding: 20px;
+    background-color: #cc8686;
+    color: rgb(255, 255, 255);
+    margin: 10px 30px 10px 30px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+.ctrl-album{
+    width: 350px;
+    margin-top: 20px;
+}
+.capa2{
+    font-family: "Playfair Display", serif;
+    padding: 20px;
+    background-color: #627a50;
+    color: rgb(255, 255, 255);
+    margin: 10px 30px 10px 30px;
+    font-size: 13px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.sos-album{
+    width: 350px;
+    margin-top: 20px;
+}
+.capa3{
+    font-family: "Titan One", sans-serif;
+    padding: 20px;
+    background-color: #435d75;
+    color: rgb(255, 252, 252);
+    margin: 10px 30px 10px 30px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+.capa4{
+    font-family: "Ballet", cursive;
+    padding: 20px;
+    background-color: #d0ad0f;
+    color: rgb(255, 252, 252);
+    margin: 10px 30px 10px 30px;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.lana-album {
+    width: 350px;
+    margin-top: 20px;
+}

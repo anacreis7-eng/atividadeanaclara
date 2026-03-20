@@ -1,0 +1,78 @@
+@import url('style.css');
+
+ieldset {
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #f9e099;
+}
+.carteirinha{
+    padding: 40px;
+    margin: 20px 30px 10px 30px;
+    background-color: #cfcfcf;
+    border-radius: 5px;
+    border: 2px solid #3f3e35;
+}
+.subtitulo4{
+    text-align: center;
+    margin: 20px 0 10px 0;
+    font-family: "Great Vibes", cursive;
+    font-size: 46px;
+    color: #cc8686;
+    text-shadow: -1px -1px 7px #9e9e9b;
+}
+legend{
+    color: #000000;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-shadow: -1px -1px 7px #73726a;
+}
+.sub-tit{
+    color: black;
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+fieldset label {
+    display: block;
+    padding-top: 5px;
+}
+
+legend {
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+textarea {
+    background-color:#fffffe;
+    border-radius: 5px;
+}
+
+textarea::placeholder {
+    color: #000000;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+
+input::placeholder {
+    color: #000000;
+}
+
+button {
+    background-color: #627a50;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    font-weight: bold;
+    border: 2px solid #24211c;
+}
+
+.button1 {
+    width: 50%;
+    margin: 0  0  0 380px;
+}

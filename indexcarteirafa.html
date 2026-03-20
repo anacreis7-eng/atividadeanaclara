@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sza quiz</title>
+    <link rel="shortcut icon" href="./img/Iaco.png" type="image/x-icon">
+    <link rel="stylesheet" href="./styles/stylecarteirafa.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <img src="./img/rendaverde.png" alt="renda" class="cabecalho-renda-img">
+        <h1>Sza questions: artista do século</h1>
+        <p class="subtitulo1">Tudo sobre a maior mitomaniaca da indústria!</p>
+
+        <div class="cabecalho-menu">
+            <a href="index.html"><img src="./img/florsza.png" alt="Logo do quiz interativo" class="cabecalho-menu-img"></a>
+            <nav class="menu">
+                <a href="index.html">Questionario</a>
+                <a href="indexprojetos.html">Projetos</a>
+                <a href="indexcarteirafa.html">Carteirinha de fã</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h2 class="subtitulo4">Carteirinha de fã</h2>
+        <form>
+                <div class="carteirinha">
+                    <legend>Dados pessoais</legend>
+                    <label for="nome" class="sub-tit">Nome de fã:</label><br>
+                    <input type="text" name="nome" id="nome" placeholder="Digite o seu nome"><br>
+
+                    <label for="email" class="sub-tit">Email:</label><br><input type="email" name="email" id="email" placeholder="exemplo@com.br" required><br>
+                    
+                    <label for="musicafav" class="sub-tit">Música Fav:</label><br>
+                    <input type="text" name="musicafav" id="musicafav" placeholder="Digite..."><br>
+                    
+                    <label for="albumfav" class="sub-tit">Álbum fav:</label><br>
+                    <input type="text" name="albumfav" id="albumfav" placeholder="Digite..."><br>
+
+                    <label for="frase" class="sub-tit">Uma fase iconica:</label><br>
+                    <textarea name="frase" id="frase" placeholder="Digite aqui..." cols="140"
+                        rows="2"></textarea><br>
+
+                    <label for="img-fa" class="sub-tit">Sua foto:</label><br>
+                    <input type="file" name="img-fa" id="img-fa">
+                </div>
+        </form>
+        <button onclick="alert('Enviado')" class="button1">Concluído</button>
+    </main>
+    <footer class="rodape">
+        <p>&Copy Sobre Sza. Todos os direitos reservados.</p>
+        <p>Para conhecer mais sobre mim <a href=" https://anacreis7-eng.github.io/portfolio/" class="footer-link"
+                target="_blank">clique aqui.</a></p>
+    </footer>
+</body>

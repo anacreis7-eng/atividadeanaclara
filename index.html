@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sza quiz</title>
+    <link rel="shortcut icon" href="./img/Iaco.png" type="image/x-icon">
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <img src="./img/rendaverde.png" alt="renda" class="cabecalho-renda-img">
+        <h1>Sza questions: artista do século</h1>
+        <p class="subtitulo1">Tudo sobre a maior mitomaniaca da indústria!</p>
+
+        <div class="cabecalho-menu">
+            <a href="index.html"><img src="./img/florsza.png" alt="Logo do quiz interativo" class="cabecalho-menu-img"></a>
+            <nav class="menu">
+                <a href="index.html">Questionario</a>
+                <a href="indexprojetos.html">Projetos</a>
+                <a href="indexcarteirafa.html">Carteirinha de fã</a>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <!--Introdução quiz-->
+        <section class="container-introducao">
+            <div class="introducao">
+                <h2 class="subtitulo-introducao">Sobre o quiz:</h2>
+                <p class="introducao-p">O que você acha de testar os seu conhecimentos sobre a sua artista favorita?</p>
+                <p class="introducao-p">Descubra se você é realmente fã da Sza, a maior cantora de R&B do século XXI.</p>
+            </div>
+        </section>
+        <!--Pergunta 1: nome completo-->
+        <section class="container-secoes">
+            <div class="perg2">
+                <h2 class="subtitulo">Pergunta 1: Qual o nome completo da cantora Sza?</h2>
+                <form class="alter">
+                    <input type="radio" name="pergunta1" id="p1a">
+                    <label for="p1a">Solana Imani Rowe</label><br>
+                
+                    <input type="radio" name="pergunta1" id="p1b">
+                    <label for="p1b">Solana Tiffany Rowe</label><br>
+                
+                    <input type="radio" name="pergunta1" id="p1c">
+                    <label for="p1c">Solana Rowe Smith</label><br>
+                
+                    <input type="radio" name="pergunta1" id="p1d">
+                    <label for="p1d">Sza Smith Rowe</label><br>
+                </form>
+            </div>
+            </section>
+            <!--Pergunta 2: ano em que nasceu-->
+            <section class="container-secoes">
+                <div class="perg2">
+                    <h2 class="subtitulo">Pergunta 2: Em qual ano Sza nasceu?</h2>
+                    <form class="alter">
+                        <input type="radio" name="pergunta2" id="p2a">
+                        <label for="p2a">1990</label><br>
+                    
+                        <input type="radio" name="pergunta2" id="p2b">
+                        <label for="p2b">2000</label><br>
+                    
+                        <input type="radio" name="pergunta2" id="p2c">
+                        <label for="p2c">1989</label><br>
+                    
+                        <input type="radio" name="pergunta2" id="p2d">
+                        <label for="p2d">1987</label><br>
+                    </form>
+                </div>
+            </section>
+            <!--Pergunta 3: 1° música e ano em que lançou-->
+            <section class="container-secoes">
+                <div class="perg2">
+                    <h2 class="subtitulo">Pergunta 3: Qual a primeira música lançada e seu ano de lançamento?</h2>
+                    <form class="alter">
+                        <input type="radio" name="pergunta3" id="p3a">
+                        <label for="p3a">Country - 2012</label><br>
+                        <input type="radio" name="pergunta3" id="p3b">
+                        <label for="p3b">Love galore - 2017</label><br>
+                        <input type="radio" name="pergunta3" id="p3c">
+                        <label for="p3c">I Hate U - 2022</label><br>
+                        <input type="radio" name="pergunta3" id="p3d">
+                        <label for="p3d"> Drew Barrymore - 2017</label><br>
+                    </form>
+                </div>
+            </section>
+            <!--Pergunta 4: 2 primeiros albuns-->
+            <section class="container-secoes1">
+                <div class="perg2">
+                    <h2 class="subtitulo">Pergunta 4: Qual é o seu álbum favorito (escolha mais de uma opção)?</h2>
+                    <form>
+                        <input type="checkbox" name="pergunta4" id="p4a" value="CTRL">
+                        <label for="p4a"><img src="./img/szactrl (2).png" alt="álbum ctrl" width="280px"></label>
+                    
+                        <input type="checkbox" name="pergunta4" id="p4b" value="SOS">
+                        <label for="p4b"><img src="./img/szasos.png" alt="álbum sos" width="280px"></label>
+                    
+                        <input type="checkbox" name="pergunta4" id="p4c" value="Lana" class="albun-lana">
+                        <label for="p4c"><img src="./img/lanasza.png" alt="álbun lana" width="280px"></label>
+                    
+                        <input type="checkbox" name="pergunta4" id="p4d" value="Z">
+                        <label for="p4d"><img src="./img/albumsza.png" alt="álbum Z" width="280px"></label>
+                    </form>
+                </div>
+                </section>
+                <!--Pergunta 5-->
+                <section class="container-secoes">
+                    <div class="perg2">
+                        <h2 class="subtitulo">Pergunta 5: Qual o sua música favorito?</h2>
+                        <form>
+                            <input type="text" name="pergunta8" id="p8" placeholder="Digite sua resposta...">
+                        </form>
+                    </div>
+                    <button onclick="alert('Quiz enviado')" class="button2">Enviar Quiz</button>
+                </section>
+                <section class="container-introducao">
+                    <div class="gabarito-sub">
+                        <h2 class="gabarito">Gabarito:</h2>
+                        <p class="gabarito-p">Pergunta 1: Solana Imani Rowe (alternativa A)</p>
+                        <p class="gabarito-p">Pergunta 2: 1989 (alternativa C)</p>
+                        <p class="gabarito-p">Pergunta 3: Country - 2012 (alternativa A)</p>
+                        <p class="gabarito-p">Pergunta 4 e 5: Pessoal</p>
+                    </div>
+                </section>
+    </main>
+    <footer class="rodape">
+        <p>&Copy Sobre Sza. Todos os direitos reservados.</p>
+        <p>Para conhecer mais sobre mim <a href=" https://anacreis7-eng.github.io/portfolio/" class="footer-link"
+                target="_blank">clique aqui.</a></p>
+    </footer>
+</body>
+</html>
